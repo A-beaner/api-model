@@ -78,6 +78,17 @@
     "last_wf_acc": 0.5344,
     "tradable": true
   },
+  "AMD": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.4806
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.4806,
+    "tradable": false
+  },
   "AMGN": {
     "accuracy_history": [
       {
@@ -112,6 +123,17 @@
     "last_wf_acc": 0.5262,
     "tradable": true
   },
+  "AMZN": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.4639
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.4639,
+    "tradable": false
+  },
   "APD": {
     "accuracy_history": [
       {
@@ -125,6 +147,17 @@
     ],
     "drift": false,
     "last_wf_acc": 0.4986,
+    "tradable": false
+  },
+  "AVGO": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.4917
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.4917,
     "tradable": false
   },
   "AXP": {
@@ -426,6 +459,17 @@
     "drift": false,
     "last_wf_acc": 0.5203,
     "tradable": true
+  },
+  "CRM": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.4917
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.4917,
+    "tradable": false
   },
   "CRWD": {
     "accuracy_history": [
@@ -908,6 +952,28 @@
     "last_wf_acc": 0.5055,
     "tradable": false
   },
+  "IBM": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.5222
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.5222,
+    "tradable": true
+  },
+  "INTC": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.4889
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.4889,
+    "tradable": false
+  },
   "ISRG": {
     "accuracy_history": [
       {
@@ -1153,6 +1219,17 @@
     "last_wf_acc": 0.5096,
     "tradable": false
   },
+  "META": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.475
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.475,
+    "tradable": false
+  },
   "MLM": {
     "accuracy_history": [
       {
@@ -1307,6 +1384,17 @@
     "last_wf_acc": 0.5194,
     "tradable": false
   },
+  "NFLX": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.4722
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.4722,
+    "tradable": false
+  },
   "NKE": {
     "accuracy_history": [
       {
@@ -1395,6 +1483,17 @@
     ],
     "drift": false,
     "last_wf_acc": 0.4563,
+    "tradable": false
+  },
+  "ORCL": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.5111
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.5111,
     "tradable": false
   },
   "OXY": {
@@ -1940,6 +2039,17 @@
     "drift": false,
     "last_wf_acc": 0.5219,
     "tradable": true
+  },
+  "TSLA": {
+    "accuracy_history": [
+      {
+        "date": "2026-12-17",
+        "wf_acc": 0.5194
+      }
+    ],
+    "drift": false,
+    "last_wf_acc": 0.5194,
+    "tradable": false
   },
   "TTWO": {
     "accuracy_history": [

@@ -718,3 +718,18 @@ Evaluated 147 tickers, 8859 out-of-sample signals.
 - **breakeven_stop**: OFF - `{"reason": "exit-side condition; set by risk policy, will A/B when trade count > 100"}`
 - **partial_take_profit**: OFF - `{"reason": "exit-side condition; set by risk policy, will A/B when trade count > 100"}`
 - **earnings_blackout**: OFF - `{"reason": "undetermined - needs earnings calendar feed"}`
+
+## 2026-12-17 01:00 UTC
+
+Evaluated 157 tickers, 9423 out-of-sample signals.
+
+- **regime_filter**: OFF - `{"fwd_above_sma50": 0.00068, "fwd_below_sma50": 0.0013}`
+- **weekend_rule**: OFF - `{"fwd_friday": 0.00221, "fwd_non_friday": 0.00066}`
+- **exposure_cap**: ENABLED - `{"reason": "edge thin (<0.1%/day) - cap deployment"}`
+- **confidence_sizing**: OFF - `{"p_up_vs_fwd_corr": 0.0087}`
+- **cooldown**: OFF - `{"fwd_after_down_day": 0.00117, "fwd_after_up_day": 0.00074}`
+- **correlation_guard**: ENABLED - `{"reason": "always-on structural guard"}`
+- **trailing_stop**: ENABLED - `{"reason": "exit-side condition; set by risk policy, will A/B when trade count > 100"}`
+- **breakeven_stop**: OFF - `{"reason": "exit-side condition; set by risk policy, will A/B when trade count > 100"}`
+- **partial_take_profit**: OFF - `{"reason": "exit-side condition; set by risk policy, will A/B when trade count > 100"}`
+- **earnings_blackout**: OFF - `{"reason": "undetermined - needs earnings calendar feed"}`
