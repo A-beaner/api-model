@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T23:48:46.284708",
+  "generated_at": "2026-12-24T23:40:52.818946",
   "conditions": {
     "regime_filter": false,
     "weekend_rule": false,
     "confidence_sizing": false,
     "cooldown": false,
-    "exposure_cap": false,
+    "exposure_cap": true,
     "correlation_guard": true,
     "trailing_stop": true,
     "breakeven_stop": false,
